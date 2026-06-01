@@ -1,0 +1,11 @@
+2026-06-01 23:13:22,546 [INFO] Sending API Request to /fapi/v1/order with payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780335802546}
+2026-06-01 23:13:23,105 [INFO] Received API Response [Status 400]: {'code': -1021, 'msg': "Timestamp for this request was 1000ms ahead of the server's time."}
+2026-06-01 23:13:23,106 [ERROR] Execution Error: Binance API Error: Timestamp for this request was 1000ms ahead of the server's time. (Code: -1021)
+2026-06-01 23:14:15,639 [INFO] Sending API Request to /fapi/v1/order with payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780335855639}
+2026-06-01 23:14:16,080 [INFO] Received API Response [Status 400]: {'code': -1022, 'msg': 'Signature for this request is not valid.'}
+2026-06-01 23:14:16,080 [ERROR] Execution Error: Binance API Error: Signature for this request is not valid. (Code: -1022)
+2026-06-01 23:15:59,246 [INFO] Sending Authenticated API Request to /fapi/v1/order
+2026-06-01 23:15:59,660 [INFO] Received API Response [Status 400]: {'code': -1022, 'msg': 'Signature for this request is not valid.'}
+2026-06-01 23:15:59,660 [ERROR] Execution Error: Binance API Error: Signature for this request is not valid. (Code: -1022)
+2026-06-01 23:24:07,339 [INFO] Sending Authenticated POST API Request to /fapi/v1/order
+2026-06-01 23:24:07,655 [INFO] Received API Response [Status 200]: {'orderId': 13717600877, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'DFljK2Xv0qYQp3qLXvzc8L', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780336447516}
