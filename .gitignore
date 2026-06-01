@@ -1,0 +1,14 @@
+# Ignore secret credentials
+.env
+
+# Ignore local execution logs (or keep them out of global tracking if needed)
+*.log
+
+# Ignore python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore virtual environments
+venv/
+.venv/
